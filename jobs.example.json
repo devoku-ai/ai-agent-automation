@@ -1,0 +1,74 @@
+{
+  "jobs": [
+    {
+      "name": "Invoice entry",
+      "agent": "finance",
+      "trigger": {"every_minutes": 30},
+      "duration_minutes": 6,
+      "tokens_in": 9000,
+      "tokens_out": 900,
+      "tools": ["shared mailbox", "accounting portal"],
+      "rules": ["Read each supplier invoice", "Match it to a purchase order", "Park anything without a match"],
+      "models": {"primary": "model-a", "backup": "model-b"},
+      "stop_when": "no unread invoices are left",
+      "supervisor": {"check_every_minutes": 60, "on_stall": "restart and log"},
+      "report": "count entered and count parked, each hour"
+    },
+    {
+      "name": "Bank reconciliation",
+      "agent": "finance",
+      "trigger": {"daily_at": "06:30"},
+      "duration_minutes": 25,
+      "tokens_in": 60000,
+      "tokens_out": 5000,
+      "tools": ["bank portal browser session", "ledger"],
+      "rules": ["Match by amount and reference", "List unmatched lines with a guess at the cause"],
+      "models": {"primary": "model-a", "backup": "model-b"},
+      "stop_when": "every line is matched or listed",
+      "supervisor": {"check_every_minutes": 15, "on_stall": "restart and log"},
+      "report": "unmatched lines in chat"
+    },
+    {
+      "name": "Order support triage",
+      "agent": "support",
+      "trigger": {"every_minutes": 10},
+      "duration_minutes": 3,
+      "tokens_in": 6000,
+      "tokens_out": 500,
+      "tools": ["support inbox", "order system"],
+      "rules": ["Look up the order", "Label by topic", "Never refund without approval"],
+      "models": {"primary": "model-a", "backup": "model-b"},
+      "stop_when": "no unread mail is left",
+      "supervisor": {"check_every_minutes": 60, "on_stall": "restart and log"},
+      "report": "routed count each hour"
+    },
+    {
+      "name": "Supplier confirmations",
+      "agent": "operations",
+      "trigger": {"daily_at": "08:00"},
+      "duration_minutes": 15,
+      "tokens_in": 25000,
+      "tokens_out": 3000,
+      "tools": ["purchase order list", "mailbox"],
+      "rules": ["Chase every order with no confirmation after two days", "One email per supplier"],
+      "models": {"primary": "model-a", "backup": "model-b"},
+      "stop_when": "every open order has a confirmation or a chaser sent",
+      "supervisor": {"check_every_minutes": 30, "on_stall": "restart and log"},
+      "report": "orders chased and orders confirmed"
+    },
+    {
+      "name": "Lead capture",
+      "agent": "sales",
+      "trigger": {"every_minutes": 5},
+      "duration_minutes": 6,
+      "tokens_in": 3000,
+      "tokens_out": 400,
+      "tools": ["web form inbox", "crm"],
+      "rules": ["Create the contact"],
+      "models": {"primary": "model-a"},
+      "stop_when": "no new form entries are left",
+      "supervisor": {"check_every_minutes": 60, "on_stall": "restart and log"},
+      "report": "new contacts each hour"
+    }
+  ]
+}
