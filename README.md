@@ -135,6 +135,7 @@ Every agent runs on an always on Devoku computer, 24/7, and one computer can run
 
 When a system has no API, the agent works in a real browser that is signed in with the logins you stored. You can watch that browser live and take it over yourself, for example when a login needs a person.
 <img width="1016" height="409" alt="image" src="https://github.com/user-attachments/assets/14b70bfc-8d7f-460a-a048-c8b920676ca4" />
+
 <img width="1341" height="664" alt="image" src="https://github.com/user-attachments/assets/2d85719e-a989-4160-9807-0fdea11a0053" />
 
 ### Worked example: invoice entry on Devoku
