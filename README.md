@@ -130,6 +130,7 @@ The spec fields are not tied to one product, but each one maps onto a feature of
 | `report` | The agent's chat | Each run reports back in the chat for that agent |
 
 ### What makes it different
+<img width="1025" height="709" alt="image" src="https://github.com/user-attachments/assets/13103f7f-b2b2-4b8d-9c12-a575bb3c55ce" />
 
 Every agent runs on an always on Devoku computer, 24/7, and one computer can run many agents. A job keeps running after you close the laptop, and the files, logins and learned steps stay on that computer between runs. The next run starts where the last one stopped instead of from a blank machine.
 
