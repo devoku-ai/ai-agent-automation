@@ -1,9 +1,8 @@
 # AI Agent Automation
 
-<img width="2560" height="640" alt="image" src="https://github.com/user-attachments/assets/f3a3cc81-0896-41ea-b3ea-6850f4966878" />
-
 <p align="center">
   <a href="https://www.devoku.com/">
+    <img width="2560" height="640" alt="AI Agent Automation" src="https://github.com/user-attachments/assets/f3a3cc81-0896-41ea-b3ea-6850f4966878" />
   </a>
 </p>
 
