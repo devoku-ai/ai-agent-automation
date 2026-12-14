@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://www.devoku.com/">
-    <img width="2560" height="640" alt="AI Agent Automation" src="https://github.com/user-attachments/assets/f3a3cc81-0896-41ea-b3ea-6850f4966878" />
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/568be575-6425-4929-9617-1e2790bc8b07" />
   </a>
 </p>
 
