@@ -215,3 +215,4 @@ MIT. The code and analysis in this repo are original to it.
 
 - [agentic-ai-solutions](https://github.com/devoku-ai/agentic-ai-solutions): rank business tasks for agent fit and simulate retries and supervisors.
 - [what-are-ai-agents](https://github.com/devoku-ai/what-are-ai-agents): explain what AI agents are and label tools as chatbot, workflow or agent.
+- [ai-browser-agent](https://github.com/devoku-ai/ai-browser-agent): flag price and stock changes in a daily portal check run by a browser agent.
