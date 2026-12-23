@@ -218,3 +218,4 @@ MIT. The code and analysis in this repo are original to it.
 - [ai-browser-agent](https://github.com/devoku-ai/ai-browser-agent): flag price and stock changes in a daily portal check run by a browser agent.
 - [custom-ai-agents](https://github.com/devoku-ai/custom-ai-agents): turn a process checklist into an agent's rules and schedule.
 - [no-code-ai-agent-builder](https://github.com/devoku-ai/no-code-ai-agent-builder): score an agent job brief and build a first agent step by step.
+- [ai-agent-communication](https://github.com/devoku-ai/ai-agent-communication): connect two agents step by step and audit what they say to each other.
