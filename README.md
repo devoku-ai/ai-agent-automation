@@ -219,3 +219,4 @@ MIT. The code and analysis in this repo are original to it.
 - [custom-ai-agents](https://github.com/devoku-ai/custom-ai-agents): turn a process checklist into an agent's rules and schedule.
 - [no-code-ai-agent-builder](https://github.com/devoku-ai/no-code-ai-agent-builder): score an agent job brief and build a first agent step by step.
 - [ai-agent-communication](https://github.com/devoku-ai/ai-agent-communication): connect two agents step by step and audit what they say to each other.
+- [ai-agent-dashboard](https://github.com/devoku-ai/ai-agent-dashboard): check next runs, read run history and retry a failed job.
